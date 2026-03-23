@@ -1,0 +1,159 @@
+<html lang="en">
+<head>
+    <title>TechBlog</title>
+    <style>
+        * {
+            font-family: Georgia, serif;
+            padding: 6px;
+        }
+
+        header {
+            background-color: #1a1a2e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #16213e;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+
+        main {
+            width: 70%;
+            float: left;
+        }
+
+        aside {
+            width: 25%;
+            float: right;
+            background-color: #f0f0f0;
+            border: 1px solid #ccc;
+            margin-top: 10px;
+        }
+
+        article {
+            background-color: white;
+            border: 1px solid #ccc;
+            padding: 14px;
+            margin: 10px;
+        }
+
+        section {
+            background-color: #e8eaf6;
+            border: 1px solid #ccc;
+            padding: 14px;
+            margin: 10px;
+        }
+
+        footer {
+            background-color: #1a1a2e;
+            color: white;
+            text-align: center;
+            padding: 14px;
+            clear: both;
+        }
+
+        footer a {
+            color: #90caf9;
+        }
+
+        label {
+            display: block;
+            margin-top: 8px;
+        }
+
+        input[type="text"],
+        input[type="email"] {
+            width: 80%;
+            padding: 6px;
+            margin-top: 4px;
+        }
+
+        input[type="submit"] {
+            margin-top: 10px;
+            padding: 8px 16px;
+            background-color: #1a1a2e;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>TechBlog</h1>
+        <p>Your daily dose of technology news and tutorials</p>
+    </header>
+
+    <nav>
+        <a href="#articles">Home</a>
+        <a href="#newsletter">Newsletter</a>
+        <a href="#sidebar">Related Links</a>
+    </nav>
+
+    <main id="articles">
+
+        <h2>Latest Articles</h2>
+
+        <article>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Git_icon.svg/480px-Git_icon.svg.png"
+                 alt="Git version control logo" width="200" height="150">
+            <h3>What is Git and Why Should You Learn It?</h3>
+            <p>
+                Git is a free and open-source version control system. It helps developers
+                track changes in their code and collaborate with others easily.
+            </p>
+            <a href="https://git-scm.com/doc" target="_blank">Read full Git documentation</a>
+        </article>
+
+        <article>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/480px-HTML5_logo_and_wordmark.svg.png"
+                 alt="HTML5 logo" width="200" height="150">
+            <h3>Understanding Semantic HTML and Why It Matters</h3>
+            <p>
+                Semantic HTML means using the correct HTML elements for their purpose.
+                It improves accessibility and helps search engines understand your content.
+            </p>
+            <a href="https://developer.mozilla.org/en-US/docs/Glossary/Semantics" target="_blank">Learn more about Semantic HTML</a>
+        </article>
+
+        <section id="newsletter">
+            <h2>Subscribe to Our Newsletter</h2>
+            <form>
+                <label for="sub-name">Your Full Name :</label>
+                <input type="text" id="sub-name" name="sub-name" placeholder="Enter your name">
+
+                <label for="sub-email">Your Email Address :</label>
+                <input type="email" id="sub-email" name="sub-email" placeholder="Enter your email">
+
+                <input type="submit" value="Subscribe">
+            </form>
+        </section>
+
+    </main>
+
+    <aside id="sidebar">
+        <h2>Related Links</h2>
+        <ul>
+            <li><a href="https://developer.mozilla.org" target="_blank">MDN Web Docs</a></li>
+            <li><a href="https://www.w3schools.com" target="_blank">W3Schools</a></li>
+            <li><a href="https://git-scm.com" target="_blank">Official Git Website</a></li>
+            <li><a href="https://github.com" target="_blank">GitHub</a></li>
+            <li><a href="https://css-tricks.com" target="_blank">CSS Tricks</a></li>
+        </ul>
+    </aside>
+
+    <footer>
+        <p>&copy; 2024 TechBlog. All rights reserved.</p>
+        <a href="mailto:techblog@example.com">Contact us at techblog@example.com</a>
+    </footer>
+
+</body>
+</html>
